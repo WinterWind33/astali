@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.12.1] - 2027-01-01
+
+### Changed
+
+- Updated the copyright year to 2027.
+
+### Security
+
+- Updated the app's libraries and build tools to fix security advisories.
+
 ## [1.12.0] - 2026-11-09
 
 ### Added

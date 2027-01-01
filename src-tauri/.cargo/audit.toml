@@ -1,0 +1,13 @@
+# Advisories `cargo audit` skips. Each needs a reason; remove it once it no longer applies.
+
+[advisories]
+# zbus and zvariant 4.x are only in Cargo.lock: keyring 3 lists them for its async Secret Service feature, which Astali
+# doesn't enable, so they are never compiled (`cargo tree --target all -i zbus@4.4.0` prints nothing).
+# An ignored advisory is ignored for every version: keep the zbus 5 that tauri-plugin-opener uses at 5.19.3 or later,
+# and zvariant 5 at 5.15.2 or later. Remove these when keyring moves off zbus 4.
+ignore = [
+  "RUSTSEC-2026-0724",
+  "RUSTSEC-2026-0740",
+  "RUSTSEC-2026-0741",
+  "RUSTSEC-2026-0752",
+]
